@@ -1,0 +1,1 @@
+SELECT * FROM vw_monthly_merchant_ecv LIMIT 15;
